@@ -8,19 +8,19 @@ C# Syntax
 
 C# Plus.NET Syntax
 
-	- Expression
-	
-	- Keyword
-	
-	- Operator
+- Expression
+
+- Keyword
+
+- Operator
 	
 How It Work
 
-	- Tokenizer
-	
-	- Syntax Parser
-	
-	- Compiler
+- Tokenizer
+
+- Syntax Parser
+
+- Compiler
 	
 PRO License
 
