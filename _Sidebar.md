@@ -26,11 +26,11 @@
 
 [getting_started]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Getting-Started
 [who_use_it]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/Who-use-it
-[csharp_syntax]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/CSharp-Syntax
-[csharp_plusnet_syntax]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/CSharp-Plus.NET-Syntax
-[csharp_plusnet_syntax_expression]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/CSharp-Plus.NET-Syntax-Expression
-[csharp_plusnet_syntax_keyword]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/CSharp-Plus.NET-Syntax-Keyword
-[csharp_plusnet_syntax_operator]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/CSharp-Plus.NET-Syntax-Operator
+[csharp_syntax]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/C#-Syntax
+[csharp_plusnet_syntax]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/C#-Plus.NET-Syntax
+[csharp_plusnet_syntax_expression]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/C#-Plus.NET-Syntax-Expression
+[csharp_plusnet_syntax_keyword]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/C#-Plus.NET-Syntax-Keyword
+[csharp_plusnet_syntax_operator]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/C#-Plus.NET-Syntax-Operator
 [how_it_works]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/How-It-Works
 [how_it_works_tokenizer]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/How-It-Works-Tokenizer
 [how_it_works_syntax_parser]: https://github.com/zzzprojects/Eval-Expression.NET/wiki/How-It-Works-Syntax-Parser
