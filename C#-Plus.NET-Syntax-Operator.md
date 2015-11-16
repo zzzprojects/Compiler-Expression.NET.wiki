@@ -1,9 +1,16 @@
 **Plus.NET Keyword:**
+- Array Implicit ..
 - Exclusive-OR - Alternative ^|
 - Exclusive-OR Assignation - Alternative ^|=
 - Exponent ^^
 - Exponent Assignation ^^=
 - Not Equals - Alternative <>
+
+## Array Implicit ...
+Declare an implicit array that can be used in a constructor
+```csharp
+var result = Eval.Execute("var list = new List<int>() { 1, 2..100 };")
+```
 
 ## Exclusive-OR - Alternative ^|
 The exclusive-OR assignment operator. Same as '^' operator.
