@@ -26,6 +26,7 @@ for (int x1 = 0; x1 < 10; x1++)
 }
 return result;
 ```
+> This keyword is very useful in switch statement to break the outer loop or switch statement
 
 ## Break Outer
 Break the current and the first parent for a loop (do, for, foreach, while) or switch statement.
@@ -50,6 +51,7 @@ for (int x1 = 0; x1 < 10; x1++)
 }
 return result;
 ```
+> This keyword is very useful in switch statement to break the outer loop or switch statement
 
 ## Check
 Checks whether the reference is null and then switches the control flow just like an 'if' statement.
