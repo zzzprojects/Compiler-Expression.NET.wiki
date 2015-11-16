@@ -9,3 +9,9 @@ If you can write the code in a method body then we support it!
 - Generic Type
 - Lambda Expression
 - Number Suffix
+
+You can even access to C# 6.0 features even if you are using C# 4.0.
+
+- string interpolation
+- typename
+- null conditional member access
