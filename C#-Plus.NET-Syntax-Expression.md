@@ -26,7 +26,7 @@ var result = Eval.Execute("return 1 + { return 2 * 3 } + { 5 * 6}");
 ```
 
 ## Recursive Lambda Expression
-** Allow to create a recursive lambda expression
+**Allow to create a recursive lambda expression**
 ```csharp
 var result = Eval.Execute<int>(@"
 	Func<int, int> leonardo = fib(x) => { 
