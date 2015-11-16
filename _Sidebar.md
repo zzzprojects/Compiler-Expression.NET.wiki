@@ -18,7 +18,7 @@
 
 - [Tokenizer][how_it_works_tokenizer]
 
-- [Syntax Parser][how_it_works_syntax_parser]
+- [Parser][how_it_works_parser]
 
 - [Compiler][how_it_works_compiler]
 	
@@ -33,7 +33,7 @@
 [csharp_plusnet_syntax_operator]: https://github.com/zzzprojects/Compiler-Expression.NET/wiki/C%23-Plus.NET-Syntax-Operator
 [how_it_works]: https://github.com/zzzprojects/Compiler-Expression.NET/wiki/How-It-Works
 [how_it_works_tokenizer]: https://github.com/zzzprojects/Compiler-Expression.NET/wiki/How-It-Works-Tokenizer
-[how_it_works_syntax_parser]: https://github.com/zzzprojects/Compiler-Expression.NET/wiki/How-It-Works-Syntax-Parser
+[how_it_works_parser]: https://github.com/zzzprojects/Compiler-Expression.NET/wiki/How-It-Works-Parser
 [how_it_works_compiler]: https://github.com/zzzprojects/Compiler-Expression.NET/wiki/How-It-Works-Compiler
 [pro_license]: https://github.com/zzzprojects/Compiler-Expression.NET/wiki/PRO-License
 [website]: http://compiler-expression.net/
