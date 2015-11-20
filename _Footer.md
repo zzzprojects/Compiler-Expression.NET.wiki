@@ -1,5 +1,5 @@
-Website: [http://compiler-expression.net/][website]
+Need more info? sales@zzzprojects.com
 
-Have question, comment? sales@zzzprojects.com
+Website: [http://compiler-expression.net/][website]
 
 [website]: http://compiler-expression.net/
